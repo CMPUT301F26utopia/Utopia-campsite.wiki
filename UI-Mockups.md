@@ -1,1 +1,1 @@
-![UI Lookup - Includes All Views](https://github.com/JoshuaL05/Utopia-campsite/blob/main/doc/UI%20Mockup/UI%20Lookup%20-%20INCLUDES%20ALL%20VEWS.png?raw=true)
+![UI Lookup - INCLUDES ALL VIEWS](https://github.com/JoshuaL05/Utopia-campsite/blob/main/doc/UI%20Mockup/UI%20Lookup%20-%20INCLUDES%20ALL%20VEWS.png?raw=true)
