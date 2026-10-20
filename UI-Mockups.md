@@ -1,1 +1,1 @@
-<img width="8000" height="3858" alt="UI Lookup -  INCLUDES ALL VIEWS" src="https://github.com/user-attachments/assets/21d0308d-8065-40eb-97cf-bf57464a4119" />
+![UI Lookup - Includes All Views](https://github.com/JoshuaL05/Utopia-campsite/blob/main/doc/UI%20Mockup/UI%20Lookup%20-%20INCLUDES%20ALL%20VEWS.png?raw=true)
