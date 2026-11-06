@@ -1,0 +1,1 @@
+![UI Lookup - PROJECT PART 3.png](https://github.com/CMPUT301F26utopia/Utopia-campsite/blob/main/doc/UI%20Mockup/UI%20Lookup%20-%20PROJECT%20PART%203.png)
