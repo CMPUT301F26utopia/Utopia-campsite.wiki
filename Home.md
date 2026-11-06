@@ -3,9 +3,9 @@
 - [[CRC Cards]]
 - [[Product Backlog - Project Part 2]]
 - [[UI Mockups - Project Part 2]]
-- [[Storyboards]]
+- [[Storyboards - Project Part 2]]
 
 - [[Product Backlog - Project Part 3]]
 - [[UI Mockups - Project Part 3]]
-
+- [[Storyboards - Project Part 3]]
 
