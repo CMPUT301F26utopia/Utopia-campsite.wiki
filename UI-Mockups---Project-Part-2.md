@@ -1,0 +1,1 @@
+![UI Lookup - INCLUDES ALL VIEWS.png](https://github.com/CMPUT301F26utopia/Utopia-campsite/blob/main/doc/UI%20Mockup/UI%20Lookup%20-%20%20INCLUDES%20ALL%20VIEWS.png)
