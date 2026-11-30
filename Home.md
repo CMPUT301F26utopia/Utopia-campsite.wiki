@@ -13,3 +13,5 @@
 - [[Storyboards - Project Part 4]]
 - [[Product Backlog - Project Part 4]]
 - [[UI Mockup - Project Part 4]]
+- [UML Class Diagram - Project Part 4](https://github.com/CMPUT301F26utopia/Utopia-campsite/wiki/UML-Class-Diagram---Project-Part-4)
+- [CRC Cards - Project Part 4](https://github.com/CMPUT301F26utopia/Utopia-campsite/wiki/CRC-Cards---Project-Part-4)
